@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kicks Kenya - Sell Shoes</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f5f5;color:#111}
+header{background:#111;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+header h1{font-size:22px} header h1 span{color:#ffcc00}
+nav a{color:#fff;text-decoration:none;margin-left:15px;font-size:14px}
+.hero{background:#ffcc00;padding:40px 20px;text-align:center}
+.hero h2{font-size:32px} .hero p{margin:10px 0}
+.btn{background:#111;color:#fff;padding:12px 20px;border:none;border-radius:8px;font-size:16px;cursor:pointer}
+.container{max-width:1000px;margin:20px auto;padding:0 15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.1);text-align:center;padding-bottom:15px}
+.card img{width:100%;height:180px;object-fit:cover}
+.card h3{margin:10px 0 5px} .price{color:#e60000;font-weight:bold;font-size:18px}
+.card button{background:#25D366;color:#fff;border:none;padding:10px 15px;border-radius:20px;margin-top:10px;cursor:pointer}
+footer{background:#111;color:#fff;text-align:center;padding:20px;margin-top:30px}
+input,select{padding:10px;width:100%;margin:8px 0;border:1px solid #ddd;border-radius:8px}
+</style>
+</head>
+<body>
+<header><h1>KICKS <span>KENYA</span></h1><nav><a href="#">Home</a><a href="#shop">Shop</a><a href="#sell">Sell</a></nav></header>
+<div class="hero"><h2>Buy & Sell Original Kicks in Kenya</h2><p>Best prices in Nairobi • Thika • Mombasa • Delivery Countrywide</p><a href="#shop"><button class="btn">Shop Now</button></a></div>
+<div class="container" id="shop"><h2 style="margin-bottom:15px">🔥 Trending Shoes</h2><div class="grid"><div class="card"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"><h3>Nike Air Jordan 1</h3><p>Size 40 - 45</p><div class="price">KSh 4,500</div><a href="https://wa.me/254700000000?text=Hi Kicks Kenya, I want Jordan 1"><button>Order on WhatsApp</button></a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500"><h3>Nike Air Force 1</h3><p>Size 39 - 44</p><div class="price">KSh 3,800</div><a href="https://wa.me/254700000000?text=Hi Kicks Kenya, I want Air Force 1"><button>Order on WhatsApp</button></a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500"><h3>Adidas Samba</h3><p>Size 40 - 45</p><div class="price">KSh 3,500</div><a href="https://wa.me/254700000000?text=Hi Kicks Kenya, I want Samba"><button>Order on WhatsApp</button></a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=500"><h3>New Balance 550</h3><p>Size 40 - 44</p><div class="price">KSh 4,200</div><a href="https://wa.me/254700000000?text=Hi Kicks Kenya, I want New Balance 550"><button>Order on WhatsApp</button></a></div>
+</div>
+
+<h2 id="sell" style="margin:30px 0 10px">💰 Sell Your Shoes With Us</h2>
+<div style="background:#fff;padding:20px;border-radius:12px">
+<p>Fill this and we will list your shoes for FREE:</p>
+<input type="text" id="shoeName" placeholder="Shoe Name e.g. Nike Dunk Low">
+<input type="text" id="shoePrice" placeholder="Your Price e.g. 3500">
+<input type="text" id="shoeSize" placeholder="Size e.g. 42">
+<button class="btn" style="width:100%" onclick="sellShoe()">List My Shoe on WhatsApp</button>
+</div>
+</div>
+
+<footer><h3>KICKS KENYA</h3><p>Thika • Nairobi • Delivery Countrywide</p><p style="margin-top:10px">WhatsApp: 0700 000 000 | Instagram: @kicks.kenya</p><p>© 2026 Kicks Kenya</p></footer>
+
+<script>
+function sellShoe(){
+var n=document.getElementById('shoeName').value;
+var p=document.getElementById('shoePrice').value;
+var s=document.getElementById('shoeSize').value;
+if(!n||!p){alert('Please fill shoe name and price');return;}
+var msg="Hi Kicks Kenya, I want to sell: "+n+" | Price: KSh "+p+" | Size: "+s;
+window.open("https://wa.me/254798148448?text="+encodeURIComponent(msg));
+}
+</script>
+</body>
+</html>
